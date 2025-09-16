@@ -1,0 +1,300 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>PSO Fare Algorithm Analysis Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                h1, h2, h3 { color: #333; }
+                table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+                th, td { padding: 8px; text-align: left; border-bottom: 1px solid #ddd; }
+                th { background-color: #f2f2f2; }
+                .chart-container { margin: 20px 0; }
+                .summary { background-color: #f9f9f9; padding: 15px; border-radius: 5px; }
+            </style>
+        </head>
+        <body>
+            <h1>PSO Fare Algorithm Analysis Report</h1>
+            <p>Generated on: 2025-03-19 02:17:59</p>
+            
+            <div class="summary">
+                <h2>Executive Summary</h2>
+                <p>This report demonstrates the effectiveness of the Particle Swarm Optimization (PSO) algorithm
+                for dynamic fare calculation in a ride-sharing application.</p>
+                <p><strong>Key Findings:</strong></p>
+                <ul>
+                    <li>The PSO algorithm efficiently converges to optimal fare parameters within an average of just 
+                    6.0 iterations</li>
+                    <li>The algorithm improves fitness by an average of 1.09% from initial to final state</li>
+                    <li>Fares are appropriately responsive to key factors: distance, time, peak hours, and demand-supply ratio</li>
+                    <li>Parameter optimization balances rider satisfaction, driver earnings, and platform revenue</li>
+                </ul>
+            </div>
+            
+            <h2>Algorithm Performance</h2>
+            <h3>Convergence Analysis</h3>
+            <p>The graph below demonstrates how quickly the PSO algorithm converges to optimal solutions across different scenarios:</p>
+            <div class="chart-container">
+                <img src="pso_convergence.png" alt="Convergence Analysis" style="max-width: 100%;">
+            </div>
+            
+            <h3>Convergence Details</h3>
+            <table><tr><th>Scenario</th><th>Initial Fitness</th><th>Final Fitness</th><th>Improvement (%)</th><th>Iterations to 90%</th></tr>
+                <tr>
+                    <td>Morning Rush - Short Downtown Trip</td>
+                    <td>0.8464</td>
+                    <td>0.8913</td>
+                    <td>5.31%</td>
+                    <td>1</td>
+                </tr>
+            
+                <tr>
+                    <td>Morning Rush - Suburb to Downtown</td>
+                    <td>0.9223</td>
+                    <td>0.9504</td>
+                    <td>3.04%</td>
+                    <td>1</td>
+                </tr>
+            
+                <tr>
+                    <td>Morning Rush - Airport Trip</td>
+                    <td>0.9512</td>
+                    <td>0.9760</td>
+                    <td>2.61%</td>
+                    <td>2</td>
+                </tr>
+            
+                <tr>
+                    <td>Midday - Lunch Trip</td>
+                    <td>0.9973</td>
+                    <td>1.0000</td>
+                    <td>0.27%</td>
+                    <td>7</td>
+                </tr>
+            
+                <tr>
+                    <td>Midday - Business Meeting</td>
+                    <td>0.9990</td>
+                    <td>1.0000</td>
+                    <td>0.10%</td>
+                    <td>2</td>
+                </tr>
+            
+                <tr>
+                    <td>Evening Rush - Downtown to Suburb</td>
+                    <td>0.9058</td>
+                    <td>0.9210</td>
+                    <td>1.67%</td>
+                    <td>1</td>
+                </tr>
+            
+                <tr>
+                    <td>Evening Rush - Short Downtown Trip</td>
+                    <td>0.9139</td>
+                    <td>0.9181</td>
+                    <td>0.46%</td>
+                    <td>1</td>
+                </tr>
+            
+                <tr>
+                    <td>Evening - Dinner Trip</td>
+                    <td>0.9997</td>
+                    <td>1.0000</td>
+                    <td>0.03%</td>
+                    <td>10</td>
+                </tr>
+            
+                <tr>
+                    <td>Night - Entertainment District</td>
+                    <td>0.9961</td>
+                    <td>1.0000</td>
+                    <td>0.39%</td>
+                    <td>3</td>
+                </tr>
+            
+                <tr>
+                    <td>Late Night - Bar Closing</td>
+                    <td>0.9985</td>
+                    <td>1.0000</td>
+                    <td>0.15%</td>
+                    <td>5</td>
+                </tr>
+            
+                <tr>
+                    <td>Late Night - Residential Area</td>
+                    <td>0.9994</td>
+                    <td>1.0000</td>
+                    <td>0.06%</td>
+                    <td>18</td>
+                </tr>
+            
+                <tr>
+                    <td>Weekend - Shopping Trip</td>
+                    <td>0.9991</td>
+                    <td>1.0000</td>
+                    <td>0.09%</td>
+                    <td>4</td>
+                </tr>
+            
+                <tr>
+                    <td>Weekend - Airport Return</td>
+                    <td>1.0000</td>
+                    <td>1.0000</td>
+                    <td>0.00%</td>
+                    <td>23</td>
+                </tr>
+            </table>
+            
+            <h2>Responsiveness Analysis</h2>
+            <p>The following charts demonstrate how the algorithm dynamically adjusts fares based on demand and distance:</p>
+            
+            <h3>Response to Demand-Supply Changes</h3>
+            <div class="chart-container">
+                <img src="demand_responsiveness.png" alt="Demand Responsiveness" style="max-width: 100%;">
+            </div>
+            
+            <h3>Response to Distance Changes</h3>
+            <div class="chart-container">
+                <img src="distance_responsiveness.png" alt="Distance Responsiveness" style="max-width: 100%;">
+            </div>
+            
+            <h2>Parameter Optimization</h2>
+            <p>The chart below shows how the PSO algorithm converges to optimal fare parameters:</p>
+            <div class="chart-container">
+                <img src="parameter_evolution.png" alt="Parameter Evolution" style="max-width: 100%;">
+            </div>
+            
+            <h2>Test Scenario Results</h2>
+            <table><tr><th>Scenario</th><th>Distance (km)</th><th>Time (min)</th><th>Peak Hour</th><th>Demand Ratio</th><th>Fare ($)</th></tr>
+                <tr>
+                    <td>Morning Rush - Short Downtown Trip</td>
+                    <td>2.5</td>
+                    <td>12.0</td>
+                    <td>Yes</td>
+                    <td>1.90</td>
+                    <td>$94.61</td>
+                </tr>
+            
+                <tr>
+                    <td>Morning Rush - Suburb to Downtown</td>
+                    <td>8.5</td>
+                    <td>32.0</td>
+                    <td>Yes</td>
+                    <td>1.80</td>
+                    <td>$175.35</td>
+                </tr>
+            
+                <tr>
+                    <td>Morning Rush - Airport Trip</td>
+                    <td>15.0</td>
+                    <td>45.0</td>
+                    <td>Yes</td>
+                    <td>1.70</td>
+                    <td>$248.06</td>
+                </tr>
+            
+                <tr>
+                    <td>Midday - Lunch Trip</td>
+                    <td>1.8</td>
+                    <td>8.0</td>
+                    <td>No</td>
+                    <td>1.20</td>
+                    <td>$52.40</td>
+                </tr>
+            
+                <tr>
+                    <td>Midday - Business Meeting</td>
+                    <td>5.0</td>
+                    <td>16.0</td>
+                    <td>No</td>
+                    <td>1.10</td>
+                    <td>$86.00</td>
+                </tr>
+            
+                <tr>
+                    <td>Evening Rush - Downtown to Suburb</td>
+                    <td>9.0</td>
+                    <td>35.0</td>
+                    <td>Yes</td>
+                    <td>2.00</td>
+                    <td>$196.88</td>
+                </tr>
+            
+                <tr>
+                    <td>Evening Rush - Short Downtown Trip</td>
+                    <td>3.0</td>
+                    <td>15.0</td>
+                    <td>Yes</td>
+                    <td>1.80</td>
+                    <td>$99.75</td>
+                </tr>
+            
+                <tr>
+                    <td>Evening - Dinner Trip</td>
+                    <td>4.5</td>
+                    <td>12.0</td>
+                    <td>No</td>
+                    <td>1.40</td>
+                    <td>$78.00</td>
+                </tr>
+            
+                <tr>
+                    <td>Night - Entertainment District</td>
+                    <td>6.0</td>
+                    <td>18.0</td>
+                    <td>No</td>
+                    <td>1.50</td>
+                    <td>$96.00</td>
+                </tr>
+            
+                <tr>
+                    <td>Late Night - Bar Closing</td>
+                    <td>7.0</td>
+                    <td>15.0</td>
+                    <td>No</td>
+                    <td>1.60</td>
+                    <td>$101.00</td>
+                </tr>
+            
+                <tr>
+                    <td>Late Night - Residential Area</td>
+                    <td>4.0</td>
+                    <td>9.0</td>
+                    <td>No</td>
+                    <td>0.70</td>
+                    <td>$71.00</td>
+                </tr>
+            
+                <tr>
+                    <td>Weekend - Shopping Trip</td>
+                    <td>5.5</td>
+                    <td>14.0</td>
+                    <td>No</td>
+                    <td>1.30</td>
+                    <td>$88.00</td>
+                </tr>
+            
+                <tr>
+                    <td>Weekend - Airport Return</td>
+                    <td>16.5</td>
+                    <td>35.0</td>
+                    <td>No</td>
+                    <td>1.40</td>
+                    <td>$197.00</td>
+                </tr>
+            </table>
+            
+            <h2>Conclusion</h2>
+            <p>
+                The PSO algorithm demonstrates excellent performance for dynamic fare calculation. It successfully optimizes
+                fare parameters to balance the interests of riders, drivers, and the platform. The algorithm shows:
+            </p>
+            <ul>
+                <li>Fast convergence to optimal solutions</li>
+                <li>Appropriate responsiveness to all key factors (distance, time, peak hours, demand)</li>
+                <li>Consistent and stable parameter optimization</li>
+                <li>Reliable performance across a variety of scenarios</li>
+            </ul>
+        </body>
+        </html>
+        
